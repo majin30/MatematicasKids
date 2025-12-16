@@ -1,29 +1,29 @@
 {
   "expo": {
-    "name": "MatematicasKids",
-    "slug": "MatematicasKids",
+    "name": "Matemáticas Kids",
+    "slug": "matematicas-kids",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon2.png",
+    "assetBundlePatterns": ["**/*"],
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/icon2.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#4B6BFF"
     },
     "android": {
+      "package": "com.majin.matematicaskids",
+      "versionCode": 2,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+        "foregroundImage": "./assets/icon2.png",
+        "backgroundColor": "#4B6BFF"
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "extra": {
+      "eas": {
+        "projectId": "52502c8e-873a-4c96-8d27-a1d784d4bbdb"
+      }
     }
   }
 }
